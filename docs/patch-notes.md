@@ -5,3 +5,4 @@
 - patch 4 — tiger ninja — pixel invaders
 - patch 5 — tiger ninja — pixel invaders
 - patch 6 — tiger ninja — pixel invaders
+- patch 7 — tiger ninja — pixel invaders
